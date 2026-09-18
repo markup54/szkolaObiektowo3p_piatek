@@ -38,3 +38,6 @@ Uczen uczen2 = new Uczen();
 Console.WriteLine("Liczba uczniów " + Uczen.LiczbaUczniow);
 //Wywołanie pola klasy poprawne Uczen.LiczbaUczniow
 //nazwa klasy . nazwa pola
+
+Nauczyciel nauczycielWF = new Nauczyciel("Asia", "Pomidor", 30, "Wf");
+Console.WriteLine(nauczycielWF);

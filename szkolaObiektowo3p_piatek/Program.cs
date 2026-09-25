@@ -41,3 +41,6 @@ Console.WriteLine("Liczba uczniów " + Uczen.LiczbaUczniow);
 
 Nauczyciel nauczycielWF = new Nauczyciel("Asia", "Pomidor", 30, "Wf");
 Console.WriteLine(nauczycielWF);
+
+Wychowawca wychowawca3pte = new Wychowawca("Angelika", "Rybka", 25, "fizyka");
+wychowawca3pte.wypiszDaneOWychowawcy();

@@ -8,7 +8,7 @@ namespace szkolaObiektowo3p_piatek
 {
     public class Nauczyciel:Osoba
     {
-        private string przedmiot;
+        protected string przedmiot;
 
         public Nauczyciel()
         {

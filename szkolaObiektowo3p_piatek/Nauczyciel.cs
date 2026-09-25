@@ -24,6 +24,7 @@ namespace szkolaObiektowo3p_piatek
         public override string? ToString()
         {
             return base.ToString()+" przedmiot "+przedmiot;
+
         }
     }
 }

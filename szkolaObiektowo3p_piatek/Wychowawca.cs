@@ -25,5 +25,10 @@ namespace szkolaObiektowo3p_piatek
             Console.WriteLine("nauczany przedmiot " + przedmiot);
 
               }
+
+        public override string? ToString()
+        {
+            return imie+", "+nazwisko;
+        }
     }
 }

@@ -44,3 +44,10 @@ Console.WriteLine(nauczycielWF);
 
 Wychowawca wychowawca3pte = new Wychowawca("Angelika", "Rybka", 25, "fizyka");
 wychowawca3pte.wypiszDaneOWychowawcy();
+
+Klasa klasa3p = new Klasa(3,'p',wychowawca3pte);
+klasa3p.wypiszInfoOKlasie();
+klasa3p.dodajUczniaDoKlasy(uczen);
+klasa3p.dodajUczniaDoKlasy(uczen1);
+klasa3p.dodajUczniaDoKlasy(uczen2);
+klasa3p.wypiszInfoOKlasie();
